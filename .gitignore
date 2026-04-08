@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ruff_cache/
+
+# Virtual environments
+.venv
+
+# Data and output
+data/
+*.xlsx
+*.csv
+
+# Environment variables
+.env
+.env.*
+
+# Sensitive config (contains API keys, local paths)
+config.yaml
+
+# Logs
+*.log
+data/raw/batch/crawl.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+nul
+
+# Tests
+tests/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

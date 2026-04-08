@@ -1,0 +1,107 @@
+crawl:
+  keyword: "算法工程师"
+  city: "杭州"
+  pages: 3
+  delay_min: 2
+  delay_max: 5
+  browser_path: ""
+rules:
+  outsourcer_keywords:
+    - "外包"
+    - "人力"
+    - "猎头"
+    - "人才服务"
+    - "劳务派遣"
+    - "人力资源"
+    - "RPO"
+    - "灵活用工"
+    - "岗位外包"
+    - "项目外包"
+    - "驻场"
+    - "外派"
+    - "bpo"
+    - "人力外包"
+    - "技术外包"
+    - "软件外包"
+    - "众包"
+  overtime_keywords:
+    - "弹性工作"
+    - "能吃苦"
+    - "抗压"
+    - "偶尔加班"
+    - "多劳多得"
+    - "狼性"
+    - "扁平化"
+    - "接受高强度"
+    - "适应快节奏"
+    - "996"
+    - "大小周"
+    - "弹性坐班"
+    - "奋斗者"
+    - "创业心态"
+    - "自驱力强"
+    - "结果导向"
+    - "目标导向"
+    - "拥抱变化"
+    - "不定时工作"
+    - "综合工时"
+    - "全勤奖"
+    - "加班补贴"
+    - "项目攻坚"
+    - "紧急上线"
+    - "服从安排"
+    - "能接受加班"
+    - "适应加班"
+    - "必要时加班"
+  low_salary_keywords:
+    - "底薪"
+    - "底薪+提成"
+    - "无责底薪"
+    - "有责底薪"
+    - "绩效工资"
+    - "基本工资"
+  company_red_flags:
+    - "试用期不缴"
+    - "不缴社保"
+    - "无社保"
+    - "单休"
+    - "月休四天"
+    - "月休3天"
+    - "月休两天"
+    - "6天工作"
+    - "白班夜班"
+    - "两班倒"
+    - "三班倒"
+    - "轮班"
+  salary_red_flags:
+    - "面议"
+    - "薪资面议"
+    - "薪酬面议"
+  max_salary_range_ratio: 2.5
+  min_salary_threshold: 5
+  city_salary_thresholds:
+    "北京": 12
+    "上海": 12
+    "广州": 8
+    "深圳": 10
+    "杭州": 10
+    "成都": 5
+    "南京": 8
+    "武汉": 6
+    "西安": 5
+    "重庆": 5
+    "苏州": 8
+    "天津": 6
+  frequent_hire_threshold: 5
+  small_company_threshold: 50
+  description_min_length: 50
+
+ai:
+  enabled: false
+  api_key: "sk-xxx"
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-4o-mini"
+
+output:
+  raw_dir: "data/raw"
+  result_dir: "data/result"
